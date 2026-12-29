@@ -1,0 +1,49 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "forex-sessions",
+  "title": "Forex Sessions",
+  "description": "See which forex sessions are open: Asia, London and New York.",
+  "icon": "extension_icon.png",
+  "author": "ariefrahmansyah",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "categories": [
+    "Finance",
+    "Productivity"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "show-forex-sessions",
+      "title": "Show Forex Sessions",
+      "subtitle": "Forex Sessions",
+      "description": "Show the Asia, London and New York sessions on a globe and a 24-hour timeline.",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.104.20",
+    "d3-geo": "^3.1.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/d3-geo": "^3.1.0",
+    "@types/node": "22.19.17",
+    "@types/react": "19.0.10",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-specification": "^1.0.5",
+    "eslint": "^10.5.0",
+    "prettier": "^3.8.5",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint"
+  }
+}
